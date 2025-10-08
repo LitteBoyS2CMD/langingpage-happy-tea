@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "tailwindcss -i ./css/main.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./css/main.css -o ./dist/output.css"
+  },
+  "dependencies": {
+    "tailwindcss": "^4.1.13",
+    "@tailwindcss/cli": "^4.1.13"
+  }
+}

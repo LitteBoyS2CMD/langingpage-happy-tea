@@ -1,0 +1,24 @@
+.logos-wrapper {
+    animation: moveleft 20s linear infinite;
+    -webkit-animation: moveleft 20s linear infinite;
+}
+
+@keyframes moveleft {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@-webkit-keyframes moveleft {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
